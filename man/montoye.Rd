@@ -7,9 +7,9 @@
 \alias{montoye_rw}
 \title{Neural networks for energy expenditure prediction}
 \format{
-Objects of class "nnet"
+Objects of class "nnet.formula"
 
-An object of class \code{nnet.formula} (inherits from \code{nnet}) of length 7.
+An object of class \code{nnet.formula} (inherits from \code{nnet}) of length 8.
 }
 \usage{
 montoye_lw

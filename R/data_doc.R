@@ -1,6 +1,6 @@
 #' Neural networks for energy expenditure prediction
 #'
-#' @format Objects of class "nnet"
+#' @format Objects of class "nnet.formula"
 #'
 #' @references \doi{10.1080/1091367X.2017.1337638}
 #'
